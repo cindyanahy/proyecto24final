@@ -1,0 +1,1 @@
+Este es el sistema básico en PHP sin frameworks para el Salón de Eventos.

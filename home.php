@@ -1,0 +1,1 @@
+<h1>Bienvenido al Sistema de Gestión del Salón de Eventos</h1>
